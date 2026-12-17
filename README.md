@@ -2,7 +2,7 @@
 
 ## Problema:
 Áreas diferentes normalmente enviam planilhas de despesas por exemplo com formatos e nomes de colunas diferentes,
-reformar e consolidar tudo manualmente é mais lento e tem mais propensão a erros.
+refazer e consolidar tudo manualmente é mais lento e tem mais propensão a erros.
 
 ## Solução:
 Um Script em Python que usa a biblioteca 'pandas' para a gestão e manipulação dos dados da planilha. Padroniza os nomes das colunas,
