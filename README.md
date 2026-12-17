@@ -1,4 +1,4 @@
-## Consolidador de Planilhas do Excel utilizando python
+# Consolidador de Planilhas do Excel utilizando python
 
 ## Problema:
 Áreas diferentes normalmente enviam planilhas de despesas por exemplo com formatos e nomes de colunas diferentes,
@@ -14,6 +14,9 @@ junta tudo em uma única tabela e gera um relátorio no Excel, com três abas: d
 3. Rode a consolidação: `py automatizacao.py`
 
 O relatório é salvo como `Relatorio Consolidado.xlsx`.
+
+## Tecnologias
+Python, pandas, openpyxl
 
 
 
